@@ -22,7 +22,7 @@ services:
       - WEBSMSD_PORT=${WEBSMSD_PORT-80}     # WEBSMSD internal port
     volumes:
       - tele-conf:/srv                      # Persistent storage
-      - ./pulse:/run/pulse:rshared          # Use host audio
+      - ./pulse:/run/pulse                  # Use host audio
       - /etc/localtime:/etc/localtime:ro    # Use host timezone
 
 volumes:
